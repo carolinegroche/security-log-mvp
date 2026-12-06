@@ -1,0 +1,9 @@
+n=100000 node_bytes=24 record_bytes=16 list_allocations=100000 array_allocations=1 list_build_ms=1.680277 array_build_ms=0.336248
+n=1000000 node_bytes=24 record_bytes=16 list_allocations=1000000 array_allocations=1 list_build_ms=21.047685 array_build_ms=4.431681
+n=5000000 node_bytes=24 record_bytes=16 list_allocations=5000000 array_allocations=1 list_build_ms=175.894361 array_build_ms=74.141680
+n=100000 node_bytes=24 record_bytes=16 list_allocations=100000 array_allocations=1 list_build_ms=1.994902 array_build_ms=0.575709
+n=1000000 node_bytes=24 record_bytes=16 list_allocations=1000000 array_allocations=1 list_build_ms=17.445547 array_build_ms=3.940167
+n=5000000 node_bytes=24 record_bytes=16 list_allocations=5000000 array_allocations=1 list_build_ms=95.538962 array_build_ms=113.049106
+n=100000 node_bytes=24 record_bytes=16 list_allocations=100000 array_allocations=1 list_build_ms=1.970224 array_build_ms=0.378111
+n=1000000 node_bytes=24 record_bytes=16 list_allocations=1000000 array_allocations=1 list_build_ms=21.984679 array_build_ms=5.853017
+n=5000000 node_bytes=24 record_bytes=16 list_allocations=5000000 array_allocations=1 list_build_ms=105.067163 array_build_ms=28.592243
