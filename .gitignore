@@ -1,0 +1,10 @@
+/baseline
+/optimized
+/benchmark
+*.o
+*.exe
+*-output.csv
+/O[023]-*.csv
+/*.s
+
+/benchmark-results/
